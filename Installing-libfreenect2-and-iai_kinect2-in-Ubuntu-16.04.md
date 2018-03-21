@@ -13,8 +13,22 @@ and [iai_kinect2 install guide](https://github.com/code-iai/iai_kinect2#install)
 sudo dpkg -i cuda-repo-ubuntu1604_9.1.85-1_amd64.deb 
 sudo apt-key adv --fetch-keys http://developer.download.nvidia.com/compute/cuda/repos/ubuntu1604/x86_64/7fa2af80.pub 
 sudo apt-get update 
-sudo apt-get install cuda 
+sudo apt-get install cuda nvidia-modprobe opencl-headers nvidia-opencl-dev
 ```
+
+Add these lines to you `~/.bashrc`:
+```
+export LD_LIBRARY_PATH="/usr/local/cuda/lib64:${LD_LIBRARY_PATH}"
+export PATH="/usr/local/cuda/bin:${PATH}"
+```
+
+Create system-wide configuration of the library path:
+```
+echo "/usr/local/cuda/lib64" | sudo tee /etc/ld.so.conf.d/cuda.conf
+sudo ldconfig
+```
+
+
 
 ## LIBFREENECT2
 ### Source repository is hosted here:
