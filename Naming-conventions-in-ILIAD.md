@@ -82,7 +82,6 @@ Like topics, tfs related to a robot have to be namespaced. For example, for robo
 - robot1/base_footprint
 - robot1/base_link
 - robot1/odom
-- robot1/map
 
 Sensor tfs use the name of the corresponding sensor with the suffix "_link":
 ```
