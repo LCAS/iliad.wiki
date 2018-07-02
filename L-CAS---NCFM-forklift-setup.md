@@ -1,3 +1,23 @@
+# Connecting to the NCFM system
+
+You may also check http://lcas.lincoln.ac.uk/iptracker to connect directly within UoL networks
+
+## remote SSH
+
+* NCFM server: `ssh -p 10013 iliad@ngrok.lcas.group`
+* Forklift: `ssh -p 10011 iliad@ngrok.lcas.group`
+
+## OpenVPN:
+
+* install the provided configuration (ask mhanheide@lincoln.ac.uk for the certificates etc) and configure as described in https://github.com/marc-hanheide/setup-simple-openvpn/wiki#l-cas-instructions
+* connect to the NCFM server with this open-vpn installation
+* IP accessible in this setup:
+  * `192.168.100.100` the "Kolmorgen Vehicle Server", 
+    * access the web interface at http://192.168.100.100
+    * access KM Nav Server via telnet at `telnet 192.168.100.100 5432`
+  * `192.168.100.101` the Alienware PC, running all the ILIAD software.
+    * use this as your ROS master, by downloading [`ros-network.sh`](https://github.com/marc-hanheide/network-scripts/blob/master/ros-network.sh) and running is as `source ./ros-network.sh  192.168.100.101` on your own computer
+
 # Forklift
 
 Alienware PC
