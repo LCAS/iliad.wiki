@@ -58,11 +58,42 @@ An Intel NUC installed to run as central coordinator node
 
 the current crontab is
 ```
-*/1 * * * * /home/iliad/network-scripts/iptracker.sh -n iliad-forklift-1
-*/5 * * * * /home/iliad/network-scripts/power-cycle.sh 
+SHELL=/bin/bash
 
-@reboot /usr/bin/tmux new-session -d -s "ngrok" /home/iliad/.local/bin/ngrok start-all
+
+*/5 * * * * /home/iliad/network-scripts/iptracker.sh -n iliad-ncfm-server
+
+@reboot /home/iliad/crontab-autostart.sh
 ```
+
+### ~/crontab-autostart.sh (stub, used by crontab)
+
+```
+#!/bin/bash
+
+# this can be put in crontab as `@reboot PATH/crontab-autostart.sh`
+
+SESSION=autostart-$USER
+
+tmux new-session -d -s $SESSION || true
+# Setup a window for tailing log files
+tmux new-window -t $SESSION:0 -n 'ngrok' || true
+tmux new-window -t $SESSION:1 -n 'tmule' || true
+
+tmux select-window -t $SESSION:0
+tmux send-keys  C-c
+tmux send-keys  C-c
+tmux send-keys "/home/iliad/.local/bin/ngrok start-all" C-m
+
+tmux select-window -t $SESSION:1
+tmux send-keys  C-c
+tmux send-keys  C-c
+tmux send-keys "# will start tmule etc" C-m 
+
+# Set default window
+tmux select-window -t $SESSION:0 
+```
+
 
 ### /etc/rc.local (entirely configured by https://github.com/marc-hanheide/setup-simple-openvpn)
 ```
