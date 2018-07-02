@@ -2,6 +2,12 @@
 
 You may also check http://lcas.lincoln.ac.uk/iptracker to connect directly within UoL networks
 
+## web services:
+
+* TMuLE server on NCFM control server is at http://tmule.iliad-ncfm-server.ngrok.lcas.group:8080/ (should autostart)
+* TMuLE server on forklift is at http://tmule.iliad-forklift-1.ngrok.lcas.group:8080/ (if running)
+
+
 ## remote SSH
 
 * NCFM server: `ssh -p 10013 iliad@ngrok.lcas.group`
