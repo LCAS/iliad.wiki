@@ -25,4 +25,11 @@
     * velodyne
 * Extended set:
     * Depth Image
-    * 
+
+# Instructions to participants:
+
+* doodle at https://doodle.com/poll/zfiwsk6asu3sk6sz
+* Give them briefing document and have them sign the consent form
+* Go to the destination indicated by the experimenter (pallet)
+* tell them about the safety feature, but if they feel unsafe, they can stop and pull out at any time
+
