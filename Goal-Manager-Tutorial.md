@@ -11,7 +11,7 @@ Example:
   - roslaunch iliad_goal_manager pallet_load_unload_demo.launch
 ```
 ## Goal manager parameters
-- `mode`: [0] click and point mode just (bypassing all functionalities),  [1] mission mode (aka normal mode loading all the fancy stuff)
+- `mode`: [0] click and point mode just (bypassing all functionalities, no gui launched),  [1] mission mode (aka normal mode loading all the fancy stuff)
 
 - `orders_file`: path to the xml file containing the pallet orders coming from the ACTOR software. File example:  https://github.com/LCAS/iliad/blob/master/iliad_goal_manager/config/OPTLoading_XMLoutput_20201208153254704.xml
 
@@ -25,8 +25,16 @@ Example:
 
 - `locations_frame_id`: name of frame where all the previous coordinates are based one. Example: `map_laser2d`
 
-#GUI
-TODO
+## GUI
+1. Check the files loaded are correct.
+2. Click the `Reload list` button to check the robots that are available.
+3. Select the robot(s) that you want to use to perform the orders by clicking on top of their names in the `Robots available` list.
+4. Select whether you allow exploration activities or not while doing the orders (this can be changed in real time after the orders are started).
+5. Click on the `Start orders` button.
+6. After starting the orders, the program will check the starting time for incoming order, and add them to queue list as its time arrives (setting all times to 0, means that as soon as the `Start orders` is pressed, all the orders are put in the queue). The program will assign queued orders to a robot as soon as it is free.
+7. `Abort all orders` button cancel all the current goals and orders and goes back to the initial state.
+8. The `Skip order` and `Abort mission` allow to perform the respective action on the selected robot from the `Active list`.
+
 
 
 
