@@ -33,7 +33,7 @@ Example:
 5. Click on the `Start orders` button.
 6. After starting the orders, the program will check the starting time for incoming order, and add them to queue list as its time arrives (setting all times to 0, means that as soon as the `Start orders` is pressed, all the orders are put in the queue). The program will assign queued orders to a robot as soon as it is free.
 7. `Abort all orders` button cancel all the current goals and orders and goes back to the initial state.
-8. The `Skip order` and `Abort mission` allow to perform the respective action on the selected robot from the `Active list`.
+8. The `Skip order` and `Abort mission` allow to perform the respective action on the selected robot from the `Active robots` list.
 
 
 
