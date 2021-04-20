@@ -26,7 +26,7 @@ Example:
 - `locations_frame_id`: name of frame where all the previous coordinates are based one. Example: `map_laser2d`
 
 ## GUI
-
+https://user-images.githubusercontent.com/22871605/115374676-f8841600-a1c4-11eb-9471-e9e34e8c70ad.png
 1. Check the files loaded are correct.
 2. Click the `Reload list` button to check the robots that are available.
 3. Select the robot(s) that you want to use to perform the orders by clicking on top of their names in the `Robots available` list.
